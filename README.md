@@ -1,6 +1,6 @@
 # Ahmed Gamal | أحمد جمال
 
-Software developer based in Riyadh. I build business and management systems and web apps at **Evtora**.
+Software developer based in Riyadh. I build business and management systems and web apps. Founder of **Evtora**.
 
 ## What I work on
 
