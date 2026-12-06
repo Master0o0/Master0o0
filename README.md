@@ -1,10 +1,15 @@
-- 👋 Hi, I’m @Master0o0
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Ahmed Gamal | أحمد جمال
 
-<!---
-Master0o0/Master0o0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software developer based in Riyadh. I build business and management systems and web apps at **Evtora**.
+
+## What I work on
+
+- **Evtora Plus**: sales and business management (POS, inventory, accounts, customers)
+- **Midavolv**: hospital and clinic management (patients, appointments, medical records, pharmacy, accounts)
+- Web apps, tools and systems for small businesses
+
+## Links
+
+- Portfolio: https://ahmedcv.evtora.org
+- Evtora: https://app.evtora.org
+- LinkedIn: https://www.linkedin.com/in/ahmed-gamal-463671235
